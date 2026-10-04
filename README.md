@@ -2,13 +2,17 @@
 
 > **Read-only archive of released versions of songnguxyz/oauth-mediawiki.** Not for installation: use [Packagist](https://packagist.org/packages/songnguxyz/oauth-mediawiki) or the [upstream repository](https://github.com/songnguxyz/flarum-ext-oauth-mediawiki).
 
-**0** versions archived · Latest: [`v1.3`](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.3) · License: `MIT` · Flarum: `^1.2.0`
+**5** versions archived · Latest: [`v1.3`](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.3) · License: `MIT` · Flarum: `^1.2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.1` | 2025-12-06 | `^1.2.0` | [Browse](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.1) |
+| `v1.1.1` | 2025-12-06 | `^1.2.0` | [Browse](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.1.1) |
+| `v1.1.2` | 2025-12-06 | `^1.2.0` | [Browse](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.1.2) |
+| `v1.2` | 2025-12-08 | `^1.2.0` | [Browse](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.2) |
+| `v1.3` | 2025-12-09 | `^1.2.0` | [Browse](https://github.com/flarchive/songnguxyz-oauth-mediawiki/tree/archive/v1.3) |
 
 Catalog entry: [packages/songnguxyz-oauth-mediawiki.json](https://github.com/flarchive/archive-index/blob/main/packages/songnguxyz-oauth-mediawiki.json)
 
