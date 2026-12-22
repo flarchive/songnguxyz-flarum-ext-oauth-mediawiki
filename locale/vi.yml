@@ -1,0 +1,30 @@
+fof-oauth:
+    admin:
+        settings:
+            providers:
+                mediawiki:
+                    description: 'Thiết lập đăng nhập MediaWiki thông qua OAuth2 tại
+                        đây. Xem tài liệu tại {link}'
+
+                    base_url_label: 'Liên kết Rest API MediaWiki'
+                    client_id_label: 'Khóa tiêu dùng (Client Key)'
+                    client_secret_label: 'Khóa bí mật (Client Secret)'
+                    user_agent_label: 'Tác nhân người dùng (User Agent)'
+                    icon_label: 'Biểu tượng nhà cung cấp (FontAwesome)'
+
+    forum:
+        log_in:
+            with_mediawiki_button: 'Đăng nhập với'
+
+        error:
+            wiki_user_blocked: 'Tài khoản MediaWiki của bạn đã bị cấm và không được
+                phép đăng nhập vào trang này.'
+            invalid_email: 'Chưa thể lấy địa chỉ email từ tài khoản MediaWiki của
+                bạn. Vui lòng sử dụng phương thức đăng nhập khác.'
+
+        providers:
+            mediawiki: 'MediaWiki'
+
+    lib:
+        providers:
+            mediawiki: 'MediaWiki'
