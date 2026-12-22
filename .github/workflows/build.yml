@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  php:
+    name: PHP / Lint & Unit Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          coverage: none
+
+      - name: Validate composer.json
+        run: composer validate --strict
+
+      - name: Install PHP dependencies
+        env:
+          COMPOSER_POLICY_ADVISORIES_BLOCK: 0
+        run: composer install --no-interaction --no-progress
+
+      - name: Lint PHP files
+        run: find src tests extend.php -name '*.php' -exec php -l {} +
+
+      - name: Run unit tests
+        run: composer test
+
+  build:
+    name: JS / Build & Format
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: js/package-lock.json
+
+      - name: Install JS dependencies
+        run: npm --prefix js ci
+
+      - name: Check formatting
+        run: npm --prefix js run format-check
+
+      - name: Build production JS
+        run: npm --prefix js run build
